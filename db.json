@@ -1,0 +1,83 @@
+{
+  "product": [
+    {
+      "id": "2",
+      "name": "Galaxy S24 Ultra",
+      "category": "Smartphone",
+      "price": 1199,
+      "brand": "Samsung",
+      "inStock": true
+    },
+    {
+      "id": "3",
+      "name": "MacBook Air M3",
+      "category": "Laptop",
+      "price": 1599,
+      "brand": "Apple",
+      "inStock": false
+    },
+    {
+      "id": "4",
+      "name": "Dell XPS 15",
+      "category": "Laptop",
+      "price": 1799,
+      "brand": "Dell",
+      "inStock": true
+    },
+    {
+      "id": "5",
+      "name": "Sony WH-1000XM5",
+      "category": "Headphones",
+      "price": 399,
+      "brand": "Sony",
+      "inStock": true
+    },
+    {
+      "id": "6",
+      "name": "Apple Watch Series 9",
+      "category": "Smartwatch",
+      "price": 499,
+      "brand": "Apple",
+      "inStock": true
+    },
+    {
+      "id": "7",
+      "name": "iPad Pro 12.9",
+      "category": "Tablet",
+      "price": 1399,
+      "brand": "Apple",
+      "inStock": false
+    },
+    {
+      "id": "8",
+      "name": "Logitech MX Master 3S",
+      "category": "Accessory",
+      "price": 99,
+      "brand": "Logitech",
+      "inStock": true
+    },
+    {
+      "id": "9",
+      "name": "PlayStation 5",
+      "category": "Gaming Console",
+      "price": 699,
+      "brand": "Sony",
+      "inStock": true
+    },
+    {
+      "id": "10",
+      "name": "Canon EOS R6",
+      "category": "Camera",
+      "price": 2499,
+      "brand": "Canon",
+      "inStock": false
+    },
+    {
+      "name": "رجل",
+      "category": "",
+      "brand": "صالح",
+      "id": "jITxouKtodY"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
